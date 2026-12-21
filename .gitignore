@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+
+
+node_modules
+.env
+prisma/dev.db
+prisma/dev.db-journal
