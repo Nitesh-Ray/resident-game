@@ -1,0 +1,832 @@
+[
+  {
+    "id": "1",
+    "pageRank": 0.09141534732779032,
+    "degree": 171,
+    "communityId": 10,
+    "kmeansCluster": 4,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.9,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "2",
+    "pageRank": 0.014281676431604641,
+    "degree": 20,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.94,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "3",
+    "pageRank": 0.038741630887875876,
+    "degree": 71,
+    "communityId": 10,
+    "kmeansCluster": 2,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.89,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "4",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 1,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "5",
+    "pageRank": 0.008771049025643548,
+    "degree": 9,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.69,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "6",
+    "pageRank": 0.033219304234569216,
+    "degree": 59,
+    "communityId": 26,
+    "kmeansCluster": 2,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.59,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "7",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 2,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "8",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 3,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "9",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 4,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "10",
+    "pageRank": 0.0042365030225368135,
+    "degree": 3,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.91,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "11",
+    "pageRank": 0.010229398856924797,
+    "degree": 13,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.91,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "12",
+    "pageRank": 0.008998480467244968,
+    "degree": 11,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.85,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "13",
+    "pageRank": 0.003970847656445785,
+    "degree": 2,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.9386439393939395,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "14",
+    "pageRank": 0.006031629852892469,
+    "degree": 6,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.88,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "15",
+    "pageRank": 0.09040225410562776,
+    "degree": 160,
+    "communityId": 26,
+    "kmeansCluster": 2,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.87,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "16",
+    "pageRank": 0.03662380663460693,
+    "degree": 59,
+    "communityId": 26,
+    "kmeansCluster": 2,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.88,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "17",
+    "pageRank": 0.01255515262215799,
+    "degree": 19,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.61,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "18",
+    "pageRank": 0.012842965592103106,
+    "degree": 17,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.84,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "19",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 5,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "20",
+    "pageRank": 0.03566766162446228,
+    "degree": 45,
+    "communityId": 8,
+    "kmeansCluster": 2,
+    "predictedRole": "support",
+    "predictedConfidence": 0.65,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "21",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 6,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "22",
+    "pageRank": 0.007543250636744391,
+    "degree": 6,
+    "communityId": 8,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.63,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "23",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 7,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "24",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 9,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "25",
+    "pageRank": 0.04566250510101452,
+    "degree": 86,
+    "communityId": 10,
+    "kmeansCluster": 2,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.82,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "26",
+    "pageRank": 0.04984055200474281,
+    "degree": 99,
+    "communityId": 10,
+    "kmeansCluster": 2,
+    "predictedRole": "support",
+    "predictedConfidence": 0.58,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "27",
+    "pageRank": 0.007706704957480124,
+    "degree": 11,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.88,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "28",
+    "pageRank": 0.011904445171234691,
+    "degree": 20,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.84,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "29",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 11,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "30",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 12,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "31",
+    "pageRank": 0.006360634674111727,
+    "degree": 8,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.65,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "32",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 13,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "33",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 14,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "34",
+    "pageRank": 0.0038579903609835438,
+    "degree": 2,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.75,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "35",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 15,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "36",
+    "pageRank": 0.004798763459694757,
+    "degree": 4,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.81,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "37",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 16,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "38",
+    "pageRank": 0.013711479529608528,
+    "degree": 22,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.96,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "39",
+    "pageRank": 0.00829425538043777,
+    "degree": 11,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.98,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "40",
+    "pageRank": 0.00879647445152647,
+    "degree": 12,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.87,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "41",
+    "pageRank": 0.004070992041509267,
+    "degree": 3,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.75,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "42",
+    "pageRank": 0.020986024751921066,
+    "degree": 25,
+    "communityId": 8,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.89,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "43",
+    "pageRank": 0.004075563621920999,
+    "degree": 2,
+    "communityId": 8,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.9429166666666667,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "44",
+    "pageRank": 0.005104444326237928,
+    "degree": 3,
+    "communityId": 8,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.61,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "45",
+    "pageRank": 0.045391786661999715,
+    "degree": 82,
+    "communityId": 26,
+    "kmeansCluster": 2,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.88,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "46",
+    "pageRank": 0.008084563936436662,
+    "degree": 11,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.86,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "47",
+    "pageRank": 0.009876210232208815,
+    "degree": 15,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.91,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "48",
+    "pageRank": 0.013119676108507873,
+    "degree": 21,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.59,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "49",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 17,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "50",
+    "pageRank": 0.010544220266305103,
+    "degree": 15,
+    "communityId": 26,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.74,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "51",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 18,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "52",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 19,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "53",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 20,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "54",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 21,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "55",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 22,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "56",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 23,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "57",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 24,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "58",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 25,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "59",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 27,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "60",
+    "pageRank": 0.013307906985184742,
+    "degree": 21,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.95,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "61",
+    "pageRank": 0.007058755713014184,
+    "degree": 8,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.7,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "62",
+    "pageRank": 0.01342980697071043,
+    "degree": 22,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.98,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "63",
+    "pageRank": 0.004858978158654669,
+    "degree": 4,
+    "communityId": 10,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.97,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "64",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 28,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "65",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 29,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "66",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 30,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "67",
+    "pageRank": 0.04113289481808725,
+    "degree": 51,
+    "communityId": 35,
+    "kmeansCluster": 2,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.91,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "68",
+    "pageRank": 0.01885238653025059,
+    "degree": 24,
+    "communityId": 35,
+    "kmeansCluster": 0,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.75,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "69",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 31,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "70",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 32,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "71",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 33,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "72",
+    "pageRank": 0.011548561574178036,
+    "degree": 13,
+    "communityId": 35,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.86,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "73",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 34,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "74",
+    "pageRank": 0.02069901600437991,
+    "degree": 24,
+    "communityId": 35,
+    "kmeansCluster": 3,
+    "predictedRole": "support",
+    "predictedConfidence": 0.62,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "75",
+    "pageRank": 0.00783475124702071,
+    "degree": 6,
+    "communityId": 35,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.73,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "76",
+    "pageRank": 0.0061283567897965725,
+    "degree": 4,
+    "communityId": 35,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.87,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "77",
+    "pageRank": 0.010149897327533288,
+    "degree": 9,
+    "communityId": 35,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.8,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "78",
+    "pageRank": 0.004812868327908518,
+    "degree": 3,
+    "communityId": 35,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.9,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "79",
+    "pageRank": 0.002688172043636767,
+    "degree": 0,
+    "communityId": 36,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.4413882648448271,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "80",
+    "pageRank": 0.029095914572446584,
+    "degree": 49,
+    "communityId": 0,
+    "kmeansCluster": 1,
+    "predictedRole": "hero",
+    "predictedConfidence": 0.84,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "81",
+    "pageRank": 0.008442423944397493,
+    "degree": 12,
+    "communityId": 0,
+    "kmeansCluster": 0,
+    "predictedRole": "villain",
+    "predictedConfidence": 0.82,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "82",
+    "pageRank": 0.007639878121520056,
+    "degree": 8,
+    "communityId": 0,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.77,
+    "predictionFeatures": "Driven by pagerank and degree"
+  },
+  {
+    "id": "83",
+    "pageRank": 0.01126785150142735,
+    "degree": 17,
+    "communityId": 0,
+    "kmeansCluster": 0,
+    "predictedRole": "support",
+    "predictedConfidence": 0.95,
+    "predictionFeatures": "Driven by pagerank and degree"
+  }
+]
