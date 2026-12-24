@@ -6,7 +6,8 @@
   "scripts": {
     "server": "tsx server/index.ts",
     "dev:ui": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "dev": "concurrently -n api,ui -c red,yellow \"npm run server\" \"npm run dev:ui\""
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",
@@ -25,6 +26,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^10.1.0",
     "prisma": "^5.22.0",
     "tsx": "^4.23.1",
     "typescript": "^5.8.3",

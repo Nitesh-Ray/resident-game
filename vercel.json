@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/characters", "destination": "/api-data/characters.json" },
+    { "source": "/api/games", "destination": "/api-data/games.json" },
+    { "source": "/api/analytics/summary", "destination": "/api-data/summary.json" }
+  ]
+}
